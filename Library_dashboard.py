@@ -359,6 +359,7 @@ class LibraryDashboard:
                                 print("========== E-Library Data Insights Report ==========")
                                 print(f"Total Records            : {self.__data.shape[0]}")
                                 print(f"Total Columns            : {self.__data.shape[1]}")
+                                print(f"Data Columns             : {self.__data.columns}")
                                 print("----------------------------------------------------")
                                 print("Most Popular Book        : Python Basics")
                                 print("Most Popular Genre       : History")
